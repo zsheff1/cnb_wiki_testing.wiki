@@ -4,7 +4,7 @@ The PennCNB is administered at multiple time-points (screening, baseline, Day 29
 
 | Test Order | Test Acronym | Test Name | Length (mins) |
 | --- | --- | --- | --- |
-| 1 | SPLLT[^1] | Short Penn List Learning Test | 3 |
+| 1 | SPLLT [^1] | Short Penn List Learning Test | 3 |
 | 2 | MPRAXIS | Motor Praxis Test | 2 |
 | 3 | SPCPTN90 | Short Penn Continuous Performance Test | 5 |
 | 4 | ER40 | Penn Emotion Recognition Test | 3.5 |
@@ -102,8 +102,8 @@ If a participant can’t complete the mouse practice or is not capable of contro
 # Entering Participant Information
 
 *   _Site_: Each site has its own unique site ID, which will appear in the dropdown. Once you are certified, your personal administrator account will be already loaded with the correct stie ID you will need access to.
-    > [!CAUTION]
-    > If you administer PennCNB assessments for both ProNET and ProCAN you will have two different sites, pronet_xx and procan_xx. Ensure you are using the correct site based on which study the assessment is associated with
+> [!CAUTION]
+> If you administer PennCNB assessments for both ProNET and ProCAN you will have two different sites, pronet_xx and procan_xx. Ensure you are using the correct site based on which study the assessment is associated with
 *   _Subject_: Enter the subject’s AMPSCZ ID which is the usual 2 letters then 5 numbers (e.g., XX12345)
 *   _Visit_: After the visit (either in person or virtual), go to [Edit Sessions page](https://webcnp.med.upenn.edu/sessions/)[^1] and complete the visit ID field with 1, 2, 3, or 4 according to this chart below:
     *   Screening = 1
