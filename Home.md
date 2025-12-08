@@ -4,15 +4,15 @@ The PennCNB is administered at multiple time-points (screening, baseline, Day 29
 
 | Test Order | Test Acronym | Test Name | Length (mins) |
 | --- | --- | --- | --- |
-| 1 | SPLLT[^1] | Short Penn List Learning Test | 3 |
-| 2 | MPRAXIS | Motor Praxis Test | 2 |
-| 3 | SPCPTN90 | Short Penn Continuous Performance Test | 5 |
-| 4 | ER40 | Penn Emotion Recognition Test | 3.5 |
+| 1 | `SPLLT`[<sup>1</sup>](#footnote-1) | Short Penn List Learning Test | 3 |
+| 2 | `MPRAXIS` | Motor Praxis Test | 2 |
+| 3 | `SPCPTN90` | Short Penn Continuous Performance Test | 5 |
+| 4 | `ER40` | Penn Emotion Recognition Test | 3.5 |
 |  |  | _break point_ |  |
-| 5 | SFNB2 | Short Fractal N-Back | 10 |
-| 6 | DIGSYM | Digit Symbol Task | 3 |
-| 7 | SVOLT | Short Visual Object Learning Test | 2.5 |
-| 8 | SCTAP | Short Computerized Finger-Tapping Test | 3.5 |
+| 5 | `SFNB2` | Short Fractal N-Back | 10 |
+| 6 | `DIGSYM` | Digit Symbol Task | 3 |
+| 7 | `SVOLT` | Short Visual Object Learning Test | 2.5 |
+| 8 | `SCTAP` | Short Computerized Finger-Tapping Test | 3.5 |
 |  |  | **Total:** | 32.5 |
 
 The ProCAN Batteries have alternate forms to mitigate practice effects (learning) between the time-points. For some tests there is only one form used, due to limited risk of learning. The versions of the batteries are as follows: 
@@ -21,20 +21,20 @@ The ProCAN Batteries have alternate forms to mitigate practice effects (learning
 
 | Visit | Battery 1 | Battery 2 |
 | --- | --- | --- |
-| Screening | SPLLT_B | ProNET_NOSPLLT |
-| Baseline | SPLLT-C | ProNET_NOSPLLT_b |
-| Treatment 1 (Day 29) | SPLLT-D | ProNET_NOSPLLT |
-| Treatment 1 (Day 56) | SPLLT-A | ProNET_NOSPLLT_b |
+| Screening | `SPLLT_B` | `ProNET_NOSPLLT` |
+| Baseline | `SPLLT-C` | `ProNET_NOSPLLT_b` |
+| Treatment 1 (Day 29) | `SPLLT-D` | `ProNET_NOSPLLT` |
+| Treatment 1 (Day 56) | `SPLLT-A` | `ProNET_NOSPLLT_b` |
 
 # Resources
 
-The detailed and most up-to-date training SOP is kept on a publicly accessible wiki. The SOP serves as a reference to guide both individuals completing the PennCNB training and certification process. To access, simply click on the link below. Make sure to review both pages by clicking on the “Training Procedures” hyperlink at the end of the first page below. 
+The detailed and most up-to-date training SOP is kept on a publicly accessible wiki. The SOP serves as a reference to guide both individuals completing the PennCNB training and certification process. To access, simply click on the link below. Make sure to review both pages by clicking on the “Training Procedures” hyperlink at the end of the first page below.\
 [Training SOP](https://github.com/upenn/cnb-pub/wiki/CNB-Training-Procedures)
 
-You should also review the Administrator Manual, which is available on the PennCNB website. Prior to certification, practice account credentials can be used to log in. This should serve as a reference guide even post PennCNB certification once you have begun assessing for a project.
+You should also review the Administrator Manual, which is available on the PennCNB website. Prior to certification, practice account credentials can be used to log in. This should serve as a reference guide even post PennCNB certification once you have begun assessing for a project.\
 [Administrator Manual](https://webcnp.med.upenn.edu/manuals.pl?name=manual)
 
-To contact the PennCNB team, submit a help desk ticket at the link below. When reporting an issue include as many details as possible including the datasetid, and screenshots of the error.
+To contact the PennCNB team, submit a help desk ticket at the link below. When reporting an issue include as many details as possible including the datasetid, and screenshots of the error.\
 [Help Desk](https://penncnb-procan.zendesk.com/hc/en-us/requests/new)
 
 # PennCNB Task Administration Guidelines
@@ -101,32 +101,38 @@ If a participant can’t complete the mouse practice or is not capable of contro
 
 *   _Site_: Each site has its own unique site ID, which will appear in the dropdown. Once you are certified, your personal administrator account will be already loaded with the correct stie ID you will need access to.
 > [!CAUTION]
-> If you administer PennCNB assessments for both ProNET and ProCAN you will have two different sites, pronet_xx and procan_xx. Ensure you are using the correct site based on which study the assessment is associated with
-*   _Subject_: Enter the subject’s AMPSCZ ID which is the usual 2 letters then 5 numbers (e.g., XX12345)
-*   _Visit_: After the visit (either in person or virtual), go to [Edit Sessions page](https://webcnp.med.upenn.edu/sessions/)[^2] and complete the visit ID field with 1, 2, 3, or 4 according to this chart below:
-    *   Screening = 1
-    *   Baseline = 2
-    *   Treatment (Day 29) = 3
-    *   Treatment (Day 56) = 4
+> If you administer PennCNB assessments for both ProNET and ProCAN you will have two different sites, `pronet_xx` and `procan_xx`. Ensure you are using the correct site based on which study the assessment is associated with
+*   _Subject_: Enter the subject’s AMPSCZ ID which is the usual 2 letters then 5 numbers (e.g., `XX12345`)
+*   _Visit_: After the visit (either in person or virtual), go to [Edit Sessions page](https://webcnp.med.upenn.edu/sessions/)[<sup>2</sup>](#footnote-2) and complete the visit ID field with `1`, `2`, `3`, or `4` according to this chart below:
+
+    | Visit Name | Visit ID |
+    | --- | --- |
+    | Screening | `1` |
+    | Baseline | `2` |
+    | Treatment (Day 29) | `3` |
+    | Treatment (Day 56) | `4` |
 
 # Completing ProctTrack
 
 ProctTrack should be completed in real time as you proctor the assessment
-1.  On the PennCNB home page (https://webcnp.med.upenn.edu) click on the "Assessments / ProctTrack" link
-2.  Find your session by entering the Battery, Site, and Date of Test
-3.  Select “Edit” in the row describing your session
-4.  As each test is completed the Status Code will become editable. Press “Edit”, select the Status Code and optionally the Comments and press “Save”.
-    *   “Good Data” indicates that at least 90% of trials are usable
-    *   “Questionable Data” indicates that at least 10% of trials are compromised in some way
-    *   “Skipped” indicates that the test was not conducted
-    *   “Incomplete” indicates that only some trials were completed
-    *   “Training Data” indicates that this task was not collected for participant assessment but for assessor training or tool testing
-5.  If you select any Status Code other than “Good Data” you will be prompted to select a comment from the drop-down list explaining that happened. You cannot select a comment for “Good Data”
+1.  On the [PennCNB Home Page](https://webcnp.med.upenn.edu) click on the `Assessments/ProctTrack` link
+2.  Find your session by entering the `Battery`, `Site`, and `Date of Test`
+3.  Select `Edit` in the row describing your session
+4.  As each test is completed the Status Code will become editable. Press `Edit`, select the Status Code and optionally the Comments and press `Save`.
+
+    | Status Code | Meaning |
+    | --- | --- |
+    | Good Data | At least 90% of trials are usable |
+    | Questionable Data | At least 10% of trials are compromised in some way |
+    | Skipped | The test was not conducted |
+    | Incomplete | Only some trials were completed |
+    | Training Data | This task was collected for assessor training or tool testing |
+5.  If you select any Status Code other than `Good Data` you will be prompted to select a comment from the drop-down list explaining that happened. You cannot select a comment for `Good Data`
 6.  Once the battery has been completed select a Status Code and Comment for the overall battery. You can optionally give a Comment with a Status Code of “Good Data” at the session level, unlike at the test level.
 7.  Indicate the assessment type and optionally record free-text notes about the assessment. 
 
 > [!IMPORTANT]
-> Because ProctTrack is completed for each battery, you will need to fill it out for the SPLLT and ProNET_NOSPLLT batteries separately.
+> Because ProctTrack is completed for each battery, you will need to fill it out for the `SPLLT` and `ProNET_NOSPLLT` batteries separately.
 
 # Virtual PennCNB Assessment
 
@@ -147,8 +153,8 @@ The “Virtual PennCNB” refers to an implementation where projects which utili
 
 1.  Welcome the participant and introduce the PennCNB
 2.  Confirm cell phones are off
-3.  Administer SPLLT task
-    *   Do not share your screen when administering the SPLLT
+3.  Administer `SPLLT` task
+    *   Do not share your screen when administering the `SPLLT`
 4.  Update ProctTrack for SPLLT
 5.  Send participants the link for their battery in the chat feature of your video conference software
 6.  Ask participant to open the link on their computer
@@ -163,12 +169,13 @@ The “Virtual PennCNB” refers to an implementation where projects which utili
 ## Administration Advice
 
 *   Make sure both your camera is on AND the participant’s camera is on before you start the PennCNB.
-*   When you register the SPLLT battery, you should open the link on your (assessor’s) computer to administer the SPLLT.
-    *   ***You SHOULD NOT share your screen during the SPLLT test administration.***
-    *   Remember, you don’t send them the SPLLT link BECAUSE by sending the link to them, this action allows them to click on the buttons and effectively score their own data.
-*   When the SPLLT test is done, you will send them the link for the ProNET_NOSPLLT battery, ask them to open the link on their computer, then share their screen.
-    *   You will have to register another session (with the same subject ID) for the ProNET_NOSPLLT battery.
-    *   During the ProNET_NOSPLLT battery, the participant should share their screen.
+*   When you register the SPLLT battery, you should open the link on your (assessor’s) computer to administer the `SPLLT`.
+    *   ***You SHOULD NOT share your screen during the `SPLLT` test administration.***
+    *   Remember, you don’t send them the `SPLLT` link BECAUSE by sending the link to them, this action allows them to click on the buttons and effectively score their own data.
+*   When the `SPLLT` test is done, you will send them the link for the `ProNET_NOSPLLT` battery, ask them to open the link on their computer, then share their screen.
+    *   You will have to register another session (with the same subject ID) for the `ProNET_NOSPLLT` battery.
+    *   During the `ProNET_NOSPLLT` battery, the participant should share their screen.
 
-[^1]: Note that SPLLT is administered by the **assessor** and is a separate battery from the other tests.
-[^2]: Full instructions on Editing Sessions can be found in the Administrator Manual, section [_Assessment Procedures_](https://webcnp.med.upenn.edu/manuals.pl?name=manual#procedures).
+# Footnotes
+<a name="footnote-1"></a>1: Note that `SPLLT` is administered by the **assessor** and is a separate battery from the other tests.\
+<a name="footnote-2"></a> 2: Full instructions on Editing Sessions can be found in the Administrator Manual, section [_Assessment Procedures_](https://webcnp.med.upenn.edu/manuals.pl?name=manual#procedures).
