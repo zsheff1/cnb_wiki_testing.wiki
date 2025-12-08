@@ -4,7 +4,7 @@ The PennCNB is administered at multiple time-points (screening, baseline, Day 29
 
 | Test Order | Test Acronym | Test Name | Length (mins) |
 | --- | --- | --- | --- |
-| 1 | SPLLT [^1] | Short Penn List Learning Test | 3 |
+| 1 | SPLLT[^1] | Short Penn List Learning Test | 3 |
 | 2 | MPRAXIS | Motor Praxis Test | 2 |
 | 3 | SPCPTN90 | Short Penn Continuous Performance Test | 5 |
 | 4 | ER40 | Penn Emotion Recognition Test | 3.5 |
@@ -14,8 +14,6 @@ The PennCNB is administered at multiple time-points (screening, baseline, Day 29
 | 7 | SVOLT | Short Visual Object Learning Test | 2.5 |
 | 8 | SCTAP | Short Computerized Finger-Tapping Test | 3.5 |
 |  |  | **Total:** | 32.5 |
-
-[^1]: Note that SPLLT is administered by the **assessor** and is a separate battery from the other tests.
 
 The ProCAN Batteries have alternate forms to mitigate practice effects (learning) between the time-points. For some tests there is only one form used, due to limited risk of learning. The versions of the batteries are as follows: 
 
@@ -105,13 +103,11 @@ If a participant can’t complete the mouse practice or is not capable of contro
 > [!CAUTION]
 > If you administer PennCNB assessments for both ProNET and ProCAN you will have two different sites, pronet_xx and procan_xx. Ensure you are using the correct site based on which study the assessment is associated with
 *   _Subject_: Enter the subject’s AMPSCZ ID which is the usual 2 letters then 5 numbers (e.g., XX12345)
-*   _Visit_: After the visit (either in person or virtual), go to [Edit Sessions page](https://webcnp.med.upenn.edu/sessions/)[^1] and complete the visit ID field with 1, 2, 3, or 4 according to this chart below:
+*   _Visit_: After the visit (either in person or virtual), go to [Edit Sessions page](https://webcnp.med.upenn.edu/sessions/)[^2] and complete the visit ID field with 1, 2, 3, or 4 according to this chart below:
     *   Screening = 1
     *   Baseline = 2
     *   Treatment (Day 29) = 3
     *   Treatment (Day 56) = 4
-
-[^1]: Full instructions on Editing Sessions can be found in the Administrator Manual, section [_Assessment Procedures_](https://webcnp.med.upenn.edu/manuals.pl?name=manual#procedures).
 
 # Completing ProctTrack
 
@@ -173,3 +169,6 @@ The “Virtual PennCNB” refers to an implementation where projects which utili
 *   When the SPLLT test is done, you will send them the link for the ProNET_NOSPLLT battery, ask them to open the link on their computer, then share their screen.
     *   You will have to register another session (with the same subject ID) for the ProNET_NOSPLLT battery.
     *   During the ProNET_NOSPLLT battery, the participant should share their screen.
+
+[^1]: Note that SPLLT is administered by the **assessor** and is a separate battery from the other tests.
+[^2]: Full instructions on Editing Sessions can be found in the Administrator Manual, section [_Assessment Procedures_](https://webcnp.med.upenn.edu/manuals.pl?name=manual#procedures).
