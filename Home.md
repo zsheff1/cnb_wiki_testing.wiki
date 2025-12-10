@@ -1,35 +1,32 @@
-The PennCNB is administered at multiple time-points (screening, baseline, Day 29, Day 56) and is being used to assess the cognitive domains most relevant to psychosis. There are 8 tests and their order of administration is as follows:
+The PennCNB is administered at multiple time-points and is being used to assess the cognitive domains most relevant to psychosis. There are 8 tests and their order of administration is as follows:
 
 **ProCAN Tests:**
 
-| Test Order | Test Acronym | Test Name | Length (mins) |
-| --- | --- | --- | --- |
-| 1 | `SPLLT`[<sup>1</sup>](#footnote-1) | Short Penn List Learning Test | 3 |
-| 2 | `MPRAXIS` | Motor Praxis Test | 2 |
-| 3 | `SPCPTN90` | Short Penn Continuous Performance Test | 5 |
-| 4 | `ER40` | Penn Emotion Recognition Test | 3.5 |
-|  |  | _break point_ |  |
-| 5 | `SFNB2` | Short Fractal N-Back | 10 |
-| 6 | `DIGSYM` | Digit Symbol Task | 3 |
-| 7 | `SVOLT` | Short Visual Object Learning Test | 2.5 |
-| 8 | `SCTAP` | Short Computerized Finger-Tapping Test | 3.5 |
-|  |  | **Total:** | 32.5 |
+| Battery | Test Order | Test Acronym | Test Name | Length (mins) |
+| --- | --- | --- | --- | --- |
+| `battery-1` | 1 | `SPLLT`[<sup>1</sup>](#footnote-1) | Short Penn List Learning Test | 3 |
+| `battery-2` | 2 | `MPRAXIS` | Motor Praxis Test | 2 |
+| `battery-2` | 3 | `SPCPTN90` | Short Penn Continuous Performance Test | 5 |
+| `battery-2` | 4 | `ER40` | Penn Emotion Recognition Test | 3.5 |
+|  |  |  | _break point_ |  |
+| `battery-2` | 5 | `SFNB2` | Short Fractal N-Back | 10 |
+| `battery-2` | 6 | `DIGSYM` | Digit Symbol Task | 3 |
+| `battery-2` | 7 | `SVOLT` | Short Visual Object Learning Test | 2.5 |
+| `battery-2` | 8 | `SCTAP` | Short Computerized Finger-Tapping Test | 3.5 |
+|  |  |  | **Total:** | 32.5 |
 
-The ProCAN Batteries have alternate forms to mitigate practice effects (learning) between the time-points. For some tests there is only one form used, due to limited risk of learning. The versions of the batteries are as follows: 
+The ProCAN Batteries have alternate forms to mitigate practice effects (learning) between the time-points. The versions of the batteries are as follows: 
 
 **Order of Administration:**
 
 | Visit | Battery 1 | Battery 2 |
 | --- | --- | --- |
-| Screening | `SPLLT_B` | `ProNET_NOSPLLT` |
-| Baseline | `SPLLT-C` | `ProNET_NOSPLLT_b` |
-| Treatment 1 (Day 29) | `SPLLT-D` | `ProNET_NOSPLLT` |
-| Treatment 1 (Day 56) | `SPLLT-A` | `ProNET_NOSPLLT_b` |
+| Visit 1 | `procan_visit-1_battery-1` | `procan_visit-1_battery-2` |
+| Visit 2 | `procan_visit-2_battery-1` | `procan_visit-2_battery-2` |
+| Visit 3 | `procan_visit-3_battery-1` | `procan_visit-3_battery-2` |
+| Visit 4 | `procan_visit-4_battery-1` | `procan_visit-4_battery-2` |
 
 # Resources
-
-The detailed and most up-to-date training SOP is kept on a publicly accessible wiki. The SOP serves as a reference to guide both individuals completing the PennCNB training and certification process. To access, simply click on the link below. Make sure to review both pages by clicking on the “Training Procedures” hyperlink at the end of the first page below.\
-[Training SOP](https://github.com/upenn/cnb-pub/wiki/CNB-Training-Procedures)
 
 You should also review the Administrator Manual, which is available on the PennCNB website. Prior to certification, practice account credentials can be used to log in. This should serve as a reference guide even post PennCNB certification once you have begun assessing for a project.\
 [Administrator Manual](https://webcnp.med.upenn.edu/manuals.pl?name=manual)
@@ -107,10 +104,10 @@ If a participant can’t complete the mouse practice or is not capable of contro
 
     | Visit Name | Visit ID |
     | --- | --- |
-    | Screening | `1` |
-    | Baseline | `2` |
-    | Treatment (Day 29) | `3` |
-    | Treatment (Day 56) | `4` |
+    | Visit 1 | `1` |
+    | Visit 2 | `2` |
+    | Visit 3 | `3` |
+    | Visit 4 | `4` |
 
 # Completing ProctTrack
 
@@ -132,7 +129,7 @@ ProctTrack should be completed in real time as you proctor the assessment
 7.  Indicate the assessment type and optionally record free-text notes about the assessment. 
 
 > [!IMPORTANT]
-> Because ProctTrack is completed for each battery, you will need to fill it out for the `SPLLT` and `ProNET_NOSPLLT` batteries separately.
+> Because ProctTrack is completed for each battery, you will need to fill it out for `procan_visit-x_battery-1` and `procan_visit-x_battery-2` separately.
 
 # Virtual PennCNB Assessment
 
@@ -153,28 +150,28 @@ The “Virtual PennCNB” refers to an implementation where projects which utili
 
 1.  Welcome the participant and introduce the PennCNB
 2.  Confirm cell phones are off
-3.  Administer `SPLLT` task
+3.  Administer `procan_visit-x_battery-1`, i.e., the `SPLLT` task
     *   Do not share your screen when administering the `SPLLT`
-4.  Update ProctTrack for SPLLT
-5.  Send participants the link for their battery in the chat feature of your video conference software
+4.  Update ProctTrack for `procan_visit-x_battery-1`
+5.  Send participants the link for `procan_visit-x_battery-2` in the chat feature of your video conference software
 6.  Ask participant to open the link on their computer
 7.  Ask participant to share their screen
 8.  As the participant is opening the link, pull up the ProctTrack page
     *   As a reminder, you are expected to use ProctTrack live, as the session unfolds, to track the assessment.
 9.  Administer all tasks in the remainder PennCNB battery, making sure to update ProctTrack as the battery progresses
-10. Make sure to offer the break point at the halfway mark!
+10. Make sure to offer the break point when prompted, between the `ER40` and the `SFNB2`
 11. When PennCNB is completed, thank the participant for their efforts!
 12. Enter any remaining notes into ProctTrack.
 
 ## Administration Advice
 
 *   Make sure both your camera is on AND the participant’s camera is on before you start the PennCNB.
-*   When you register the SPLLT battery, you should open the link on your (assessor’s) computer to administer the `SPLLT`.
+*   When you register `procan_visit-x_battery-1`, you should open the link on your (assessor’s) computer to administer the `SPLLT`.
     *   ***You SHOULD NOT share your screen during the `SPLLT` test administration.***
-    *   Remember, you don’t send them the `SPLLT` link BECAUSE by sending the link to them, this action allows them to click on the buttons and effectively score their own data.
-*   When the `SPLLT` test is done, you will send them the link for the `ProNET_NOSPLLT` battery, ask them to open the link on their computer, then share their screen.
-    *   You will have to register another session (with the same subject ID) for the `ProNET_NOSPLLT` battery.
-    *   During the `ProNET_NOSPLLT` battery, the participant should share their screen.
+    *   Remember, you don’t send them the `procan_visit-x_battery-1` link BECAUSE by sending the link to them, this action allows them to click on the buttons and effectively score their own data.
+*   When the `SPLLT` test is done, you will send them the link for `procan_visit-x_battery-2`, ask them to open the link on their computer, then share their screen.
+    *   You will have to register another session (with the same subject ID) for `procan_visit-x_battery-2`.
+    *   During `procan_visit-x_battery-2`, the participant should share their screen.
 
 # Footnotes
 <a name="footnote-1"></a>1: Note that `SPLLT` is administered by the **assessor** and is a separate battery from the other tests.\
