@@ -51,8 +51,6 @@ Make sure that the door is closed and that there are neither noises nor people i
 
 For in-person administration, always sit slightly behind the participant, on the same side as the computer mouse, so that you can move through the PennCNB tasks without distracting the participant when they are taking each task. Have paper and pen at hand to take notes, which you will then enter under _Test Status/Comments_ at the end of each PennCNB task. See the picture below:
 
-<img alt="Relative Position of Participant and Administrator during an In Person Assessment" src="https://github.com/upenn/cnb-pub/assets/109687073/4980433e-3d3c-4ec4-a88c-dd5a308241d5"> 
-
 ## III. Read ALL Instructions Out Loud
 
 You MUST read the instructions for each test to the participant EXACTLY as they appear on the computer screen, even when they are capable of doing so. You can explain this procedure to the participant before starting the first task by saying: “It is part of the study that I read the instructions out loud to you, even though you are capable of reading them yourself… This is so that the research is done in a standard way across all participants and so that you receive the same administration as everyone else.” 
@@ -85,8 +83,6 @@ If the participant asks about their performance or if you realize they might be 
 ## IX. First PennCNB Task in ProCAN Battery
 
 One of the first PennCNB tasks is usually the “Motor Praxis Test”:
-
-<img alt="Motor Praxis Test Title Page" src="https://github.com/upenn/cnb-pub/assets/109687073/4980433e-3d3c-4ec4-a88c-dd5a308241d5">
 
 This task is designed to measure a participant’s sensory-motor skills as well as their ability to use the computer mouse, which is the response input tool used in almost all PennCNB tasks. Only a few tasks will require the participant to use the spacebar instead of the mouse to enter responses.
 
